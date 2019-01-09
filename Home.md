@@ -1,3 +1,3 @@
-Welcome to the linnea wiki!
+Welcome to the Linnea wiki!
 
 [[Experiments]]
