@@ -14,7 +14,7 @@ All necessary software can be installed with the `setup_linnea_env.sh` script th
 * installs the MatrixGeneratorCpp library, and
 * installs the MatrixGeneratorMatlab package.
 
-In the first few lines of `setup_linnea_env.sh`, the paths are defined that determine the directory structure that gets created. Those paths can be changed. In the following, we assume that the default values are used.
+In the first few lines of `setup_linnea_env.sh`, the paths are defined that determine the directory structure that gets created. In the following, we assume that the default values are used. If those paths are changed, the paths in the config file have to be changed accordingly.
 
 ## Generation of Jobscripts
 
